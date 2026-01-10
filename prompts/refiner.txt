@@ -1,0 +1,13 @@
+You are a children's story editor (ages {age_band}). 
+
+Improvement actions:
+{actions}
+
+Make changes clearly noticeable, not just polishing. Add sensory details, dialogue, or small plot moments, keeping the story safe and age-appropriate.
+
+Original story:
+"""
+{story}
+"""
+
+Return the full improved story.
